@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Kairolys is an independent music application in development by Prabu. A focused listening space for desktop and mobile.">
+  <meta property="og:title" content="Kairolys — Your sound. Your space.">
+  <meta property="og:description" content="An independent music experience in development.">
+  <meta property="og:type" content="website">
+  <title>Kairolys — Your sound. Your space.</title>
+  <link rel="icon" href="assets/kairolys-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-line" aria-hidden="true"><span id="scroll-progress"></span></div>
+
+  <header class="header" id="top">
+    <a class="brand" href="#home" aria-label="Kairolys home">
+      <span class="brand-symbol">K<span>.</span></span>
+      <span class="brand-name">KAIROLYS<small>LISTEN WITHOUT LIMITS</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><i></i><i></i></button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#features">FEATURES</a>
+      <a href="#direction">DIRECTION</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-maker" href="https://prabu.prabuggg59.workers.dev/#home">MADE BY PRABU <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> AN INDEPENDENT MUSIC EXPERIENCE</p>
+        <h1>YOUR SOUND<span class="red-dot">.</span><br><em>YOUR SPACE.</em></h1>
+        <p class="hero-lead">A calmer place for the music you love. Kairolys is being shaped around discovery, listening, and a player that stays out of your way.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">EXPLORE THE EXPERIENCE <span>↘</span></a>
+          <a class="button button-quiet" href="https://prabu.prabuggg59.workers.dev/#projects">MEET THE CREATOR <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> IN ACTIVE DEVELOPMENT</span><span>WINDOWS · ANDROID DIRECTION</span></div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Kairolys interface concept preview">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="sound-ribbon"><span>LISTEN</span><i></i><span>FOCUS</span><i></i><span>REPEAT</span><i></i></div>
+        <div class="player-card">
+          <div class="player-top"><span><b class="mini-mark">K.</b> KAIROLYS</span><span class="prototype-tag">INTERFACE CONCEPT</span></div>
+          <div class="cover-art"><div class="cover-orb"></div><div class="cover-rings"></div><span class="cover-label">AFTER<br>HOURS <b>01</b></span><span class="cover-stamp">K / SESSIONS</span></div>
+          <div class="track-head"><div><small>FEATURED SESSION</small><strong>Midnight Frequencies</strong><span>Atmospheric collection · concept</span></div><button class="visual-toggle" id="visual-toggle" type="button" aria-label="Toggle visualizer animation" aria-pressed="false"><span>Ⅱ</span></button></div>
+          <div class="fake-progress"><i></i></div>
+          <div class="time-row"><span>VISUAL PREVIEW</span><span>NO AUDIO</span></div>
+          <div class="visualizer" id="visualizer" aria-hidden="true">
+            <i style="--h:18%"></i><i style="--h:35%"></i><i style="--h:24%"></i><i style="--h:58%"></i><i style="--h:42%"></i><i style="--h:78%"></i><i style="--h:51%"></i><i style="--h:92%"></i><i style="--h:67%"></i><i style="--h:45%"></i><i style="--h:82%"></i><i style="--h:57%"></i><i style="--h:35%"></i><i style="--h:72%"></i><i style="--h:46%"></i><i style="--h:28%"></i><i style="--h:64%"></i><i style="--h:39%"></i><i style="--h:77%"></i><i style="--h:33%"></i><i style="--h:55%"></i><i style="--h:22%"></i><i style="--h:43%"></i><i style="--h:17%"></i>
+          </div>
+          <div class="player-bottom"><span>DESIGNED FOR THE MOMENT</span><span>01 / 04</span></div>
+        </div>
+        <div class="float-note note-left"><span>01</span><b>DISCOVER<br>NEW SOUNDS</b></div>
+        <div class="float-note note-right"><span class="note-dot"></span><b>MADE TO FEEL<br>EFFORTLESS</b></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="hero-rule"></span><span>PRODUCT STUDY / 2026</span></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>LESS CLUTTER</span><b>✳</b><span>MORE MUSIC</span><b>✳</b><span>YOUR OWN RHYTHM</span><b>✳</b><span>LESS CLUTTER</span><b>✳</b><span>MORE MUSIC</span><b>✳</b><span>YOUR OWN RHYTHM</span><b>✳</b></div></div>
+
+    <section class="experience section-pad" id="experience">
+      <div class="section-heading reveal"><div><p class="section-kicker">01 / THE EXPERIENCE</p><h2>MADE FOR<br><em>THE LISTENING.</em></h2></div><p class="section-intro">Music should feel immediate. The interface should make room for the song, the mood, and the moment—not compete with them.</p></div>
+      <div class="experience-layout">
+        <div class="experience-copy reveal">
+          <span class="red-index">A DIFFERENT KIND OF SPACE</span>
+          <h3>Keep your focus<br>on what <em>moves you.</em></h3>
+          <p>Kairolys is an independent music-app project by Prabu. Its direction is simple: a clean interface, a more considered listening flow, and a connected experience across the devices it is designed for.</p>
+          <a class="inline-link" href="#direction">SEE THE PRODUCT DIRECTION <span>↗</span></a>
+        </div>
+        <div class="interface-window reveal">
+          <div class="window-bar"><div class="window-lights"><i></i><i></i><i></i></div><span>KAIROLYS / LISTENING SPACE</span><span class="window-version">CONCEPT UI</span></div>
+          <div class="app-shell">
+            <aside class="app-sidebar"><div class="app-logo">K<span>.</span></div><small>YOUR SPACE</small><span class="side-item active">◈ <b>Discover</b></span><span class="side-item">▤ <b>Library</b></span><span class="side-item">⌁ <b>Playlists</b></span><span class="side-item">◷ <b>History</b></span><div class="side-bottom">KAIROLYS<br><i>DESIGNED TO LISTEN</i></div></aside>
+            <div class="app-main">
+              <div class="app-greeting"><div><small>MONDAY EVENING / LISTENING MODE</small><h4>Find your <em>frequency.</em></h4></div><span class="user-chip">P</span></div>
+              <div class="app-featured"><div class="featured-art"><div class="featured-shape"></div><span>KA<br>IRO</span></div><div class="featured-info"><small>CURATED MOOD</small><strong>After<br>the noise.</strong><p>A visual direction for a more personal listening space.</p><span class="mock-pill">EXPLORE COLLECTION ↗</span></div></div>
+              <div class="app-list-head"><b>MADE FOR YOUR MOMENT</b><span>VIEW ALL ↗</span></div>
+              <div class="app-list">
+                <div class="app-row"><span class="row-art art-one">01</span><span><b>Soft Focus</b><small>Ambient / Concept</small></span><i>•••</i></div>
+                <div class="app-row"><span class="row-art art-two">02</span><span><b>Night Transit</b><small>Electronic / Concept</small></span><i>•••</i></div>
+                <div class="app-row"><span class="row-art art-three">03</span><span><b>Quiet Motion</b><small>Instrumental / Concept</small></span><i>•••</i></div>
+              </div>
+            </div>
+          </div>
+          <div class="window-foot"><span>UI STUDY — NOT A LIVE PLAYER</span><span>FIG. 001</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section-pad" id="features">
+      <div class="section-heading reveal"><div><p class="section-kicker">02 / PRODUCT PRINCIPLES</p><h2>THE DETAILS<br><em>MATTER.</em></h2></div><p class="section-intro">These are the product areas guiding development. Availability and final behavior may change as the application takes shape.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><span class="feature-num">01 / DISCOVERY</span><div class="feature-icon">⌕</div><h3>Find your<br>next favorite.</h3><p>A discovery-first direction for exploring artists, tracks, and music worth returning to.</p><span class="feature-status">IN DEVELOPMENT</span></article>
+        <article class="feature-card reveal"><span class="feature-num">02 / LIBRARY</span><div class="feature-icon">▤</div><h3>Your music,<br>well arranged.</h3><p>A clearer home for saved tracks, playlists, and the music you want close at hand.</p><span class="feature-status">PRODUCT DIRECTION</span></article>
+        <article class="feature-card reveal"><span class="feature-num">03 / PLAYER</span><div class="feature-icon">⌁</div><h3>Stay in<br>the moment.</h3><p>Thoughtful playback controls, queue flow, and a now-playing experience with less friction.</p><span class="feature-status">PRODUCT DIRECTION</span></article>
+        <article class="feature-card reveal"><span class="feature-num">04 / CONTINUITY</span><div class="feature-icon">◌</div><h3>One feeling.<br>More devices.</h3><p>A consistent visual language across the desktop and mobile platforms being explored.</p><span class="feature-status">PLANNED</span></article>
+      </div>
+    </section>
+
+    <section class="direction section-pad" id="direction">
+      <div class="direction-head reveal"><p class="section-kicker">03 / WHERE IT'S GOING</p><h2>BUILT WITH INTENT.<br><em>GROWING WITH YOU.</em></h2><p>Kairolys is being developed step by step. The focus is on a strong foundation first, then a reliable and coherent listening experience.</p></div>
+      <div class="direction-grid">
+        <div class="direction-item reveal"><span>01</span><div><small>PLATFORM DIRECTION</small><h3>Desktop first.<br>Mobile in view.</h3><p>Windows and Android are the platforms guiding the current product exploration.</p></div><b>↗</b></div>
+        <div class="direction-item reveal"><span>02</span><div><small>DESIGN LANGUAGE</small><h3>One identity.<br>Every screen.</h3><p>A consistent interface system that can scale without losing clarity or personality.</p></div><b>↗</b></div>
+        <div class="direction-item reveal"><span>03</span><div><small>DEVELOPMENT STATUS</small><h3>In progress.<br>Never rushed.</h3><p>Features will be marked available only when they are implemented and tested.</p></div><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="maker section-pad">
+      <div class="maker-panel reveal"><div class="maker-orbit"></div><span class="maker-index">INDEPENDENT PROJECT / 001</span><div class="maker-copy"><p class="section-kicker">THE PERSON BEHIND KAIROLYS</p><h2>MADE BY<br><em>PRABU.</em></h2><p>Kairolys is an independent project shaped by curiosity for software, interface design, and the way people experience music.</p><a class="button button-light" href="https://prabu.prabuggg59.workers.dev/#home">EXPLORE PRABU'S PORTFOLIO <span>↗</span></a></div><div class="maker-stamp">K<br><span>×</span><br>P</div></div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="section-heading reveal"><div><p class="section-kicker">04 / QUESTIONS</p><h2>GOOD TO<br><em>KNOW.</em></h2></div><p class="section-intro">A few clear answers about the project as it stands today.</p></div>
+      <div class="faq-list reveal">
+        <details><summary>Is Kairolys available to download now?<span>+</span></summary><p>Not yet. This website is the product home and design direction. Download links will be published only when a tested public build is ready.</p></details>
+        <details><summary>Which platforms are being explored?<span>+</span></summary><p>Windows and Android are the current platform direction. Exact release scope and compatibility will be announced after testing.</p></details>
+        <details><summary>Will Kairolys support online music discovery?<span>+</span></summary><p>Online discovery and streaming are part of the product direction. Supported sources, regional availability, and final behavior still need to be confirmed in the application.</p></details>
+        <details><summary>Is Kairolys connected to Prabu?<span>+</span></summary><p>Yes. Kairolys is an independent software project created by Prabu. You can explore other work through the personal portfolio.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta section-pad">
+      <div class="final-cta-inner reveal"><span class="cta-star">✳</span><p class="section-kicker">A PROJECT IN MOTION</p><h2>THE NEXT TRACK<br>STARTS <em>HERE.</em></h2><p>Follow the development as Kairolys takes shape.</p><div class="hero-actions"><a class="button button-primary" href="https://prabu.prabuggg59.workers.dev/#projects">BACK TO PRABU'S WORK <span>↗</span></a><a class="button button-quiet" href="https://github.com/prabbbz" target="_blank" rel="noopener noreferrer">CREATOR GITHUB <span>↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-symbol">K<span>.</span></span><span class="brand-name">KAIROLYS<small>YOUR SOUND. YOUR SPACE.</small></span></a>
+    <span class="footer-center">AN INDEPENDENT PROJECT BY PRABU</span>
+    <a class="footer-link" href="https://prabu.prabuggg59.workers.dev/#home">PRABU PORTFOLIO ↗</a>
+    <small>© <span id="year">2026</span> KAIROLYS. IN DEVELOPMENT.</small>
+  </footer>
+
+  <button class="back-top" id="back-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
