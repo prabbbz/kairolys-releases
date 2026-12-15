@@ -4,6 +4,7 @@
 window.KAIROLYS_CONFIG = Object.freeze({
   owner: "prabbbz",
   repo: "kairolys-releases",
+  githubProxyPath: "/api/github",
   portfolioUrl: "https://prabu.prabuggg59.workers.dev/",
   syncIntervalMs: 10 * 60 * 1000,
   changelogPaths: [

@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const cfg = window.KAIROLYS_CONFIG || { owner: "prabbbz", repo: "kairolys-releases", syncIntervalMs: 300000, changelogPaths: [] };
-  const apiRoot = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}`;
+  const apiRoot = cfg.githubProxyPath || "/api/github";
   const releasesUrl = `https://github.com/${cfg.owner}/${cfg.repo}/releases`;
   const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
   const $ = (selector) => document.querySelector(selector);
@@ -123,12 +123,17 @@
   }
 
   async function githubJson(path) {
-    const response = await fetch(`${apiRoot}${path}`, {
-      headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
+    // Requests go through a same-origin Cloudflare Pages Function.
+    // The GitHub token stays server-side in the encrypted GITHUB_TOKEN secret.
+    const proxyUrl = `${apiRoot}?path=${encodeURIComponent(path || "")}`;
+    const response = await fetch(proxyUrl, {
+      headers: { Accept: "application/vnd.github+json" },
       cache: "no-store"
     });
     if (!response.ok) {
-      const error = new Error(`GitHub API returned ${response.status}`);
+      let detail = "";
+      try { detail = (await response.clone().json()).message || ""; } catch { /* no JSON body */ }
+      const error = new Error(detail || `GitHub proxy returned ${response.status}`);
       error.status = response.status;
       throw error;
     }
@@ -277,6 +282,11 @@
     } catch (error) {
       console.error("Kairolys GitHub sync failed:", error);
       const status = error.status ? `HTTP ${error.status}` : "NETWORK ERROR";
+      const errorHint = [403, 429].includes(error.status)
+        ? "GitHub membatasi request. Periksa GITHUB_TOKEN di Cloudflare Pages Settings → Variables and Secrets."
+        : error.status === 503
+          ? "GITHUB_TOKEN belum dipasang sebagai Secret pada Cloudflare Pages."
+          : "Periksa koneksi GitHub dan konfigurasi Pages Function.";
       setSyncState("error", `GITHUB SYNC FAILED · ${status}`, "OPEN REPOSITORY");
       setText("#latest-version", "UNAVAILABLE");
       setText("#latest-date", "—");
@@ -284,7 +294,7 @@
       setText("#changelog-heading", "Unable to sync right now.");
       setText("#changelog-source", "SYNC ERROR");
       const content = $("#changelog-content");
-      if (content) content.innerHTML = `<p class="empty-note">The public GitHub API could not be reached (${escapeHtml(status)}). You can still open the source repository and its releases directly.</p><p><a href="${releasesUrl}" target="_blank" rel="noopener">Open Kairolys GitHub Releases ↗</a></p>`;
+      if (content) content.innerHTML = `<p class="empty-note">${escapeHtml(errorHint)} (${escapeHtml(status)}).</p><p><a href="${releasesUrl}" target="_blank" rel="noopener">Open Kairolys GitHub Releases ↗</a></p>`;
       setText("#changelog-updated", "LIVE DATA WILL RETRY AUTOMATICALLY");
     } finally {
       if (button) { button.disabled = false; button.classList.remove("is-loading"); }
