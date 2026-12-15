@@ -1,7 +1,22 @@
-/* Standalone host configuration. Change this URL if the Prabu portfolio hostname changes. */
-window.KAIROLYS_CONFIG = {
-  productName: "Kairolys",
-  status: "In active development",
+/* Kairolys website configuration.
+ * The public GitHub repository is the single source of truth for releases and changelog data.
+ */
+window.KAIROLYS_CONFIG = Object.freeze({
+  owner: "prabbbz",
+  repo: "kairolys-releases",
   portfolioUrl: "https://prabu.prabuggg59.workers.dev/",
-  creatorGithubUrl: "https://github.com/prabbbz"
-};
+  syncIntervalMs: 10 * 60 * 1000,
+  changelogPaths: [
+    "CHANGELOG.md",
+    "changelog.md",
+    "CHANGELOG.txt",
+    "changelog.txt",
+    "KAIROLYS_CHANGELOG.md",
+    "docs/CHANGELOG.md",
+    "docs/changelog.md",
+    "docs/CHANGES.md",
+    "kairolys-website/CHANGELOG.md",
+    "kairolys-website/changelog.md",
+    "release-notes/CHANGELOG.md"
+  ]
+});
